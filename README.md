@@ -71,6 +71,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0020-valid-parentheses) |
+| [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0232-implement-queue-using-stacks](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0232-implement-queue-using-stacks) |
 | [0844-backspace-string-compare](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -143,4 +144,16 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
