@@ -9,6 +9,7 @@
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
+| [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -42,6 +43,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
+| [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
@@ -54,6 +56,7 @@
 | [0001-two-sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
+| [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -130,6 +133,7 @@
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0383-ransom-note](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [1512-number-of-good-pairs](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1512-number-of-good-pairs) |
 ## Recursion
@@ -176,4 +180,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
