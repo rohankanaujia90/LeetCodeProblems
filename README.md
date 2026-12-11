@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -36,6 +37,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
@@ -113,6 +115,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
 | [0844-backspace-string-compare](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0876-middle-of-the-linked-list) |
 ## Counting
