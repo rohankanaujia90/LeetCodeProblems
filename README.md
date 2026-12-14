@@ -38,6 +38,7 @@
 | [0412-fizz-buzz](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0424-longest-repeating-character-replacement) |
 | [0520-detect-capital](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0520-detect-capital) |
+| [0567-permutation-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/2390-removing-stars-from-a-string) |
@@ -63,6 +64,7 @@
 | [0383-ransom-note](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0567-permutation-in-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1512-number-of-good-pairs) |
 ## Math
@@ -132,6 +134,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
+| [0567-permutation-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0876-middle-of-the-linked-list) |
 ## Counting
@@ -193,4 +196,5 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
