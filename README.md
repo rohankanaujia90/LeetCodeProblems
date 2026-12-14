@@ -13,6 +13,7 @@
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
+| [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -200,4 +201,8 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0567-permutation-in-string) |
+## Binary Search
+|  |
+| ------- |
+| [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
 <!---LeetCode Topics End-->
