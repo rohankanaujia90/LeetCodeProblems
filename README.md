@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0016-3sum-closest) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
@@ -46,6 +47,7 @@
 |  |
 | ------- |
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0016-3sum-closest) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -134,6 +136,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0016-3sum-closest) |
 | [0567-permutation-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0876-middle-of-the-linked-list) |
