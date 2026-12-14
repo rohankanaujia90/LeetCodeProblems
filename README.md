@@ -8,6 +8,7 @@
 | [0011-container-with-most-water](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0016-3sum-closest) |
+| [0074-search-a-2d-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
@@ -113,6 +114,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
 | [1672-richest-customer-wealth](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1672-richest-customer-wealth) |
 ## Bit Manipulation
 |  |
@@ -204,5 +206,6 @@
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
 | [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
 <!---LeetCode Topics End-->
