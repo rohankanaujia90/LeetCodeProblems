@@ -14,6 +14,7 @@
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
+| [0739-daily-temperatures](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -94,6 +95,7 @@
 | [0020-valid-parentheses](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0232-implement-queue-using-stacks](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0232-implement-queue-using-stacks) |
+| [0739-daily-temperatures](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2390-removing-stars-from-a-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/2390-removing-stars-from-a-string) |
@@ -208,4 +210,8 @@
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
 | [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
