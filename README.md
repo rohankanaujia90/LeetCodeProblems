@@ -8,6 +8,7 @@
 | [0011-container-with-most-water](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0016-3sum-closest) |
+| [0053-maximum-subarray](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
@@ -29,6 +30,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0509-fibonacci-number) |
@@ -221,4 +223,8 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0098-validate-binary-search-tree) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
