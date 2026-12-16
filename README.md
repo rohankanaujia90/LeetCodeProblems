@@ -179,14 +179,17 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0098-validate-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0098-validate-binary-search-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0098-validate-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0098-validate-binary-search-tree) |
 ## Greedy
 |  |
 | ------- |
@@ -214,4 +217,8 @@
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0739-daily-temperatures) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
