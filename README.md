@@ -14,6 +14,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
+| [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0739-daily-temperatures](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
@@ -58,6 +59,7 @@
 | [0015-3sum](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0016-3sum-closest) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
@@ -72,6 +74,7 @@
 | [0013-roman-to-integer](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
+| [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0383-ransom-note) |
 | [0424-longest-repeating-character-replacement](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
@@ -151,6 +154,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0876-middle-of-the-linked-list) |
@@ -221,6 +225,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
+| [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
 ## Monotonic Stack
 |  |
