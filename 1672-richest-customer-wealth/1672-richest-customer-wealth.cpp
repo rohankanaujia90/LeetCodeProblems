@@ -1,16 +1,12 @@
 class Solution {
 public:
     int maximumWealth(vector<vector<int>>& accounts) {
-        int maxWealth = 0;
-        for(int i; i < accounts.size(); i++){
-            int sum = 0;
-            for(int j = 0; j < accounts[i].size(); j++){
-                sum += accounts[i][j];
-            }
-            if(sum > maxWealth){
-                maxWealth = sum;
-            }
+        int ans=0;
+        for(auto row:accounts){
+            int sum=0;
+            for(int x:row) sum+=x;
+            ans=max(ans,sum);
         }
-        return maxWealth;
+        return ans;
     }
 };
