@@ -147,6 +147,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
+| [0203-remove-linked-list-elements](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0876-middle-of-the-linked-list) |
 ## Two Pointers
@@ -173,6 +174,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0203-remove-linked-list-elements) |
 | [0231-power-of-two](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0326-power-of-three) |
