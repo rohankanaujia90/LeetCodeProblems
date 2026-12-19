@@ -272,4 +272,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
