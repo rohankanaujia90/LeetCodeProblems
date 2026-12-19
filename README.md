@@ -74,6 +74,7 @@
 | [0013-roman-to-integer](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0383-ransom-note) |
@@ -147,6 +148,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0203-remove-linked-list-elements) |
 | [0234-palindrome-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0876-middle-of-the-linked-list) |
@@ -159,6 +161,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
 | [0344-reverse-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
