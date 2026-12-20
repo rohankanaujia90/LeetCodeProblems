@@ -209,6 +209,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0098-validate-binary-search-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -219,6 +220,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0098-validate-binary-search-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 ## Greedy
 |  |
 | ------- |
@@ -251,6 +253,7 @@
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0098-validate-binary-search-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0700-search-in-a-binary-search-tree) |
 ## Divide and Conquer
 |  |
 | ------- |
