@@ -12,6 +12,7 @@
 | [0074-search-a-2d-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0128-longest-consecutive-sequence) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
@@ -96,6 +97,7 @@
 | [0009-palindrome-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0326-power-of-three) |
@@ -113,6 +115,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0094-binary-tree-inorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0234-palindrome-linked-list) |
