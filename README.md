@@ -15,6 +15,7 @@
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0414-third-maximum-number) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0682-baseball-game) |
@@ -62,6 +63,7 @@
 | [0016-3sum-closest](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0016-3sum-closest) |
 | [0229-majority-element-ii](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
+| [0414-third-maximum-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0414-third-maximum-number) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
