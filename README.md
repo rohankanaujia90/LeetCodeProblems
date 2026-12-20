@@ -19,6 +19,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0566-reshape-the-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0682-baseball-game) |
+| [0697-degree-of-an-array](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0697-degree-of-an-array) |
 | [0739-daily-temperatures](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -86,6 +87,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0567-permutation-in-string) |
+| [0697-degree-of-an-array](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0697-degree-of-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1512-number-of-good-pairs) |
 ## Math
