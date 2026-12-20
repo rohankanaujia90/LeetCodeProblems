@@ -16,6 +16,7 @@
 | [0238-product-of-array-except-self](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0875-koko-eating-bananas) |
@@ -133,6 +134,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0074-search-a-2d-matrix) |
+| [0566-reshape-the-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0566-reshape-the-matrix) |
 | [1672-richest-customer-wealth](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1672-richest-customer-wealth) |
 ## Bit Manipulation
 |  |
@@ -145,6 +147,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0412-fizz-buzz) |
+| [0566-reshape-the-matrix](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/rohankanaujia90/LeetCodeProblems/tree/master/1920-build-array-from-permutation) |
