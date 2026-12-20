@@ -1,48 +1,31 @@
-#include <stack>
-using namespace std;
-
 class MyQueue {
-    stack<int> s1, s2;
+    stack<int> in,out;
 
-public:
-    MyQueue() {
-    }
-
-    void push(int x) {
-        s1.push(x);
-    }
-
-    int pop() {
-        if (s2.empty()) {
-            while (!s1.empty()) {
-                s2.push(s1.top());
-                s1.pop();
+    void transfer(){
+        if(out.empty()){
+            while(!in.empty()){
+                out.push(in.top());
+                in.pop();
             }
         }
+    }
 
-        if (s2.empty())
-            return -1;
+public:
+    void push(int x) { in.push(x); }
 
-        int val = s2.top();
-        s2.pop();
-        return val;
+    int pop() {
+        transfer();
+        int x=out.top();
+        out.pop();
+        return x;
     }
 
     int peek() {
-        if (s2.empty()) {
-            while (!s1.empty()) {
-                s2.push(s1.top());
-                s1.pop();
-            }
-        }
-
-        if (s2.empty())
-            return -1;
-
-        return s2.top();
+        transfer();
+        return out.top();
     }
 
     bool empty() {
-        return s1.empty() && s2.empty();
+        return in.empty() && out.empty();
     }
 };
